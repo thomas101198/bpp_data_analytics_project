@@ -1,14 +1,35 @@
 month,metric_name,anomaly_type,description,should_fixed_rule_catch,should_learned_method_catch
-2024-10-01,active_rate,LEVEL_SHIFT,Sudden downward step change of 3.5 percentage points.,True,True
-2024-04-01,arrears_rate,SLOW_DRIFT,Gradual cumulative arrears increase; individual monthly movements remain below 15%.,False,True
-2024-05-01,arrears_rate,SLOW_DRIFT,Gradual cumulative arrears increase; individual monthly movements remain below 15%.,False,True
-2024-06-01,arrears_rate,SLOW_DRIFT,Gradual cumulative arrears increase; individual monthly movements remain below 15%.,False,True
-2024-07-01,arrears_rate,SLOW_DRIFT,Gradual cumulative arrears increase; individual monthly movements remain below 15%.,False,True
-2024-08-01,arrears_rate,SLOW_DRIFT,Gradual cumulative arrears increase; individual monthly movements remain below 15%.,False,True
-2024-09-01,arrears_rate,SLOW_DRIFT,Gradual cumulative arrears increase; individual monthly movements remain below 15%.,False,True
-2025-04-01,new_mortgages_count,SEASONAL_FALSE_ALARM,Legitimate spring origination peak exceeding the fixed 15% threshold.,True,False
-2025-03-01,product_subtype_proportions,CATEGORY_DRIFT,Gradual migration from Fixed towards Tracker and SVR.,False,True
-2025-04-01,product_subtype_proportions,CATEGORY_DRIFT,Gradual migration from Fixed towards Tracker and SVR.,False,True
-2025-05-01,product_subtype_proportions,CATEGORY_DRIFT,Gradual migration from Fixed towards Tracker and SVR.,False,True
-2025-06-01,product_subtype_proportions,CATEGORY_DRIFT,Gradual migration from Fixed towards Tracker and SVR.,False,True
-2025-09-01,avg_ltv,MISSING_COLUMN,avg_ltv unavailable for this reporting month.,True,True
+2022-03-01,new_mortgages_count,seasonal_false_alarm,Normal recurring March rebound after the winter trough; not a data defect.,True,False
+2023-03-01,new_mortgages_count,seasonal_false_alarm,Normal recurring March rebound after the winter trough; not a data defect.,True,False
+2024-03-01,new_mortgages_count,seasonal_false_alarm,Normal recurring March rebound after the winter trough; not a data defect.,True,False
+2024-04-01,active_rate,level_shift,Definition-change onset: reported active rate is 22% below its clean value.,True,True
+2024-05-01,active_rate,level_shift,Persistent shifted definition: reported active rate is 22% below its clean value.,False,True
+2024-06-01,active_rate,level_shift,Persistent shifted definition: reported active rate is 22% below its clean value.,False,True
+2024-06-01,avg_ltv,missing_column,Required avg_ltv field missing in this monthly snapshot; represented by a null.,True,True
+2024-07-01,active_rate,level_shift,Persistent shifted definition: reported active rate is 22% below its clean value.,False,True
+2024-07-01,arrears_rate,slow_drift,Drift month 1/6: reported arrears rate rises 10% relative to prior month.,False,True
+2024-08-01,active_rate,level_shift,Persistent shifted definition: reported active rate is 22% below its clean value.,False,True
+2024-08-01,arrears_rate,slow_drift,Drift month 2/6: reported arrears rate rises 10% relative to prior month.,False,True
+2024-08-01,product_fixed_prop,category_drift,Joint product mix drift 1/5: Fixed share shifted -2.4 percentage points from clean mix.,False,True
+2024-08-01,product_svr_prop,category_drift,Joint product mix drift 1/5: SVR share shifted -0.5 percentage points from clean mix.,False,True
+2024-08-01,product_tracker_prop,category_drift,Joint product mix drift 1/5: Tracker share shifted +2.9 percentage points from clean mix.,False,True
+2024-09-01,active_rate,level_shift,Persistent shifted definition: reported active rate is 22% below its clean value.,False,True
+2024-09-01,arrears_rate,slow_drift,Drift month 3/6: reported arrears rate rises 10% relative to prior month.,False,True
+2024-09-01,product_fixed_prop,category_drift,Joint product mix drift 2/5: Fixed share shifted -4.8 percentage points from clean mix.,False,True
+2024-09-01,product_svr_prop,category_drift,Joint product mix drift 2/5: SVR share shifted -1.0 percentage points from clean mix.,False,True
+2024-09-01,product_tracker_prop,category_drift,Joint product mix drift 2/5: Tracker share shifted +5.8 percentage points from clean mix.,False,True
+2024-10-01,active_rate,level_shift,Persistent shifted definition: reported active rate is 22% below its clean value.,False,True
+2024-10-01,arrears_rate,slow_drift,Drift month 4/6: reported arrears rate rises 10% relative to prior month.,False,True
+2024-10-01,product_fixed_prop,category_drift,Joint product mix drift 3/5: Fixed share shifted -7.2 percentage points from clean mix.,False,True
+2024-10-01,product_svr_prop,category_drift,Joint product mix drift 3/5: SVR share shifted -1.5 percentage points from clean mix.,False,True
+2024-10-01,product_tracker_prop,category_drift,Joint product mix drift 3/5: Tracker share shifted +8.7 percentage points from clean mix.,False,True
+2024-11-01,active_rate,level_shift,Persistent shifted definition: reported active rate is 22% below its clean value.,False,True
+2024-11-01,arrears_rate,slow_drift,Drift month 5/6: reported arrears rate rises 10% relative to prior month.,False,True
+2024-11-01,product_fixed_prop,category_drift,Joint product mix drift 4/5: Fixed share shifted -9.6 percentage points from clean mix.,False,True
+2024-11-01,product_svr_prop,category_drift,Joint product mix drift 4/5: SVR share shifted -2.0 percentage points from clean mix.,False,True
+2024-11-01,product_tracker_prop,category_drift,Joint product mix drift 4/5: Tracker share shifted +11.6 percentage points from clean mix.,False,True
+2024-12-01,active_rate,level_shift,Persistent shifted definition: reported active rate is 22% below its clean value.,False,True
+2024-12-01,arrears_rate,slow_drift,Drift month 6/6: reported arrears rate rises 10% relative to prior month.,False,True
+2024-12-01,product_fixed_prop,category_drift,Joint product mix drift 5/5: Fixed share shifted -12.0 percentage points from clean mix.,False,True
+2024-12-01,product_svr_prop,category_drift,Joint product mix drift 5/5: SVR share shifted -2.5 percentage points from clean mix.,False,True
+2024-12-01,product_tracker_prop,category_drift,Joint product mix drift 5/5: Tracker share shifted +14.5 percentage points from clean mix.,False,True

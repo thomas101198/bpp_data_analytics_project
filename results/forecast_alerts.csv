@@ -1,0 +1,49 @@
+month,metric_name,method,eligible,alert,score,reason,train_end
+2024-01-01,new_mortgages_count,seasonal_naive,True,False,0.04838709677419355,Seasonal Naïve,2023-12-01
+2024-02-01,new_mortgages_count,seasonal_naive,True,False,0.04522613065326633,Seasonal Naïve,2023-12-01
+2024-03-01,new_mortgages_count,seasonal_naive,True,False,0.04897959183673469,Seasonal Naïve,2023-12-01
+2024-04-01,new_mortgages_count,seasonal_naive,True,False,0.06589147286821706,Seasonal Naïve,2023-12-01
+2024-05-01,new_mortgages_count,seasonal_naive,True,False,0.05058365758754864,Seasonal Naïve,2023-12-01
+2024-06-01,new_mortgages_count,seasonal_naive,True,False,0.0759493670886076,Seasonal Naïve,2023-12-01
+2024-07-01,new_mortgages_count,seasonal_naive,True,False,0.044444444444444446,Seasonal Naïve,2023-12-01
+2024-08-01,new_mortgages_count,seasonal_naive,True,False,0.05909090909090909,Seasonal Naïve,2023-12-01
+2024-09-01,new_mortgages_count,seasonal_naive,True,False,0.05150214592274678,Seasonal Naïve,2023-12-01
+2024-10-01,new_mortgages_count,seasonal_naive,True,False,0.05855855855855856,Seasonal Naïve,2023-12-01
+2024-11-01,new_mortgages_count,seasonal_naive,True,False,0.05392156862745098,Seasonal Naïve,2023-12-01
+2024-12-01,new_mortgages_count,seasonal_naive,True,False,0.05,Seasonal Naïve,2023-12-01
+2024-01-01,new_mortgages_count,holt_winters,True,False,0.02010052075206261,Holt-Winters,2023-12-01
+2024-02-01,new_mortgages_count,holt_winters,True,False,0.009523848029276303,Holt-Winters,2023-12-01
+2024-03-01,new_mortgages_count,holt_winters,True,False,0.0019492910423310609,Holt-Winters,2023-12-01
+2024-04-01,new_mortgages_count,holt_winters,True,False,0.026119370314838665,Holt-Winters,2023-12-01
+2024-05-01,new_mortgages_count,holt_winters,True,False,0.011235994958590102,Holt-Winters,2023-12-01
+2024-06-01,new_mortgages_count,holt_winters,True,False,0.028225864026216227,Holt-Winters,2023-12-01
+2024-07-01,new_mortgages_count,holt_winters,True,False,0.006342491574783893,Holt-Winters,2023-12-01
+2024-08-01,new_mortgages_count,holt_winters,True,False,0.006479453157372781,Holt-Winters,2023-12-01
+2024-09-01,new_mortgages_count,holt_winters,True,False,0.00616010085913335,Holt-Winters,2023-12-01
+2024-10-01,new_mortgages_count,holt_winters,True,False,0.010752632268924726,Holt-Winters,2023-12-01
+2024-11-01,new_mortgages_count,holt_winters,True,False,4.424640091666519e-08,Holt-Winters,2023-12-01
+2024-12-01,new_mortgages_count,holt_winters,True,False,0.007874001176873712,Holt-Winters,2023-12-01
+2024-01-01,balance_sum,seasonal_naive,True,True,0.1815141488732171,Seasonal Naïve,2023-12-01
+2024-02-01,balance_sum,seasonal_naive,True,True,0.1794430616154558,Seasonal Naïve,2023-12-01
+2024-03-01,balance_sum,seasonal_naive,True,True,0.1770889240557343,Seasonal Naïve,2023-12-01
+2024-04-01,balance_sum,seasonal_naive,True,True,0.17486719630026146,Seasonal Naïve,2023-12-01
+2024-05-01,balance_sum,seasonal_naive,True,True,0.17295045323510505,Seasonal Naïve,2023-12-01
+2024-06-01,balance_sum,seasonal_naive,True,True,0.17219500299653065,Seasonal Naïve,2023-12-01
+2024-07-01,balance_sum,seasonal_naive,True,True,0.17033944144476904,Seasonal Naïve,2023-12-01
+2024-08-01,balance_sum,seasonal_naive,True,True,0.16875730465862682,Seasonal Naïve,2023-12-01
+2024-09-01,balance_sum,seasonal_naive,True,True,0.1667055699059801,Seasonal Naïve,2023-12-01
+2024-10-01,balance_sum,seasonal_naive,True,True,0.16544758270547313,Seasonal Naïve,2023-12-01
+2024-11-01,balance_sum,seasonal_naive,True,True,0.16355323853819212,Seasonal Naïve,2023-12-01
+2024-12-01,balance_sum,seasonal_naive,True,True,0.16321120132163625,Seasonal Naïve,2023-12-01
+2024-01-01,balance_sum,holt_winters,True,False,0.0015492061104452552,Holt's Linear Trend,2023-12-01
+2024-02-01,balance_sum,holt_winters,True,False,0.00244751464374722,Holt's Linear Trend,2023-12-01
+2024-03-01,balance_sum,holt_winters,True,False,0.0002096147377920248,Holt's Linear Trend,2023-12-01
+2024-04-01,balance_sum,holt_winters,True,False,0.0023350797211126335,Holt's Linear Trend,2023-12-01
+2024-05-01,balance_sum,holt_winters,True,False,0.004730190560924451,Holt's Linear Trend,2023-12-01
+2024-06-01,balance_sum,holt_winters,True,False,0.006603195556097076,Holt's Linear Trend,2023-12-01
+2024-07-01,balance_sum,holt_winters,True,False,0.007383756671672274,Holt's Linear Trend,2023-12-01
+2024-08-01,balance_sum,holt_winters,True,False,0.0075994399043610395,Holt's Linear Trend,2023-12-01
+2024-09-01,balance_sum,holt_winters,True,False,0.008349429861098217,Holt's Linear Trend,2023-12-01
+2024-10-01,balance_sum,holt_winters,True,False,0.009132174444343026,Holt's Linear Trend,2023-12-01
+2024-11-01,balance_sum,holt_winters,True,False,0.008631735794210633,Holt's Linear Trend,2023-12-01
+2024-12-01,balance_sum,holt_winters,True,False,0.007654177456927387,Holt's Linear Trend,2023-12-01
