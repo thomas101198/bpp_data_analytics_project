@@ -1,0 +1,73 @@
+You are helping build the fabricated dataset for a Level 7 dissertation prototype. I need a single, reproducible Python script (pandas + numpy, fixed random seed) that generates synthetic data for an "intelligent data quality monitoring layer." No real data is involved — everything must be fabricated. Do not generate any real personal data.
+
+## CONTEXT
+
+The project adds an ML/statistical DQ layer on top of an existing rule-based DQ framework for a bank's monthly MORTGAGE reporting. The layer consumes aggregated monthly metrics (a time series) and a DQ run-log. Its thesis is that FIXED thresholds (e.g. month-on-month volume within ±15%, amount within ±5%) both false-alarm on normal seasonality and miss slow/sub-threshold drift, whereas learned, history-aware detection does better. The data must let me demonstrate exactly that, with ground-truth labels so I can measure precision/recall.
+
+## GENERATE THREE CSVs + A MANIFEST
+
+**1) mortgage_accounts.csv** — a fabricated account base (\~20,000 rows).
+
+
+
+Columns: account_id, open_date, region (6 UK-style regions), product_subtype (Fixed/Tracker/SVR), balance, ltv_band, arrears_status (Up-to-date/1-2 months/3+ months), channel (Branch/Online/Broker).
+
+
+
+Fully synthetic; no real names or identifiers.
+
+
+
+**2) monthly_metrics.csv** — 36 consecutive monthly snapshots aggregated from the account base. One row per month.
+
+
+
+Columns at minimum: month (YYYY-MM-01), new_mortgages_count, balance_sum, avg_ltv, active_rate, arrears_rate, plus category-proportion columns for product_subtype and region.
+
+
+
+Build in: a gentle upward trend in volume/balance, clear annual SEASONALITY in new_mortgages_count (spring peak, winter trough), and active_rate sitting \~80–85% with a mild seasonal dip. Add realistic month-to-month noise.
+
+
+
+**3) dq_run_log.csv** — an empty CSV file containing only the following column headers:
+
+
+
+run_id, month, metric_name, rule_type, status, rows_checked, rows_failed, threshold_used, run_timestamp.
+
+
+
+Do not populate this file with any records or implement any DQ rules within the generator.
+
+## INJECTED, LABELLED ANOMALIES
+
+Inject these into monthly_metrics and record each in an anomalies_manifest.csv (columns: month, metric_name, anomaly_type, description, should_fixed_rule_catch, should_learned_method_catch):
+
+
+
+**a) LEVEL SHIFT:** a sudden step change in active_rate in one month (definition-change analogue).
+
+
+
+**b) SLOW DRIFT:** arrears_rate creeps up gradually over \~6 months, each month-on-month move staying INSIDE ±15% (so the fixed rule misses it, the learned method should catch it).
+
+
+
+**c) SEASONAL FALSE-ALARM:** a legitimate spring spike in new_mortgages_count that BREACHES the ±15% fixed band (fixed rule false-alarms; learned/seasonal method should NOT flag it).
+
+
+
+**d) CATEGORY DRIFT:** product_subtype proportions shift over a few months (PSI/chi-squared target).
+
+
+
+**e) MISSING COLUMN:** in one month, drop/null a column that was present before (schema-change analogue).
+
+## REQUIREMENTS
+
+- One runnable .py script, fixed seed (e.g. 42) for full reproducibility.
+- Write the four CSVs to the project's data/output/ folder.
+- Comment the code and print a short summary of what was generated and which anomalies were injected in which months.
+- Keep it dependency-light: pandas, numpy, python-dateutil only.
+- The script must generate the synthetic datasets and anomaly manifest only, alongside the empty DQ run log.

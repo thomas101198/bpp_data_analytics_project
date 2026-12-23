@@ -1,0 +1,5 @@
+metric_name,model,months_assessed,traditional_alerts,forecast_alerts,alert_reduction
+balance_sum,Holt's Linear Trend,12,0,0,0
+balance_sum,Seasonal Naïve,12,0,12,-12
+new_mortgages_count,Holt-Winters,12,1,0,1
+new_mortgages_count,Seasonal Naïve,12,1,0,1

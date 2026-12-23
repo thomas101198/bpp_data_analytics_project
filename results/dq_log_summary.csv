@@ -1,0 +1,11 @@
+Validation Check,dq_log,traditional_alerts
+Total Rows,2772,252.0
+Total Months,36,36.0
+Monitored Metrics,7,7.0
+Average Rows per Month,77.0,7.0
+Total Rule Records,2772,2772.0
+Assessed Rules,2112,2112.0
+Failed Rule Executions,10,10.0
+Distinct Metric-Months with Alerts,N/A,10.0
+Metric-Months without Alerts,N/A,242.0
+Metric-Months Not Assessable,N/A,0.0
